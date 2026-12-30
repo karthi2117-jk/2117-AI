@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2117 AI - Smart AI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">✦ 2117 AI</div>
+  <div>
+    <button id="themeBtn">🌙</button>
+    <button id="loginBtn">Login</button>
+    <button id="signupBtn">Sign Up</button>
+  </div>
+</header>
+
+<div class="layout">
+
+  <aside class="sidebar">
+    <button id="newChatBtn">＋ New Chat</button>
+
+    <nav>
+      <button class="nav-btn active" data-page="chat">✧ AI Chat</button>
+      <button class="nav-btn" data-page="voice">🎙 Voice Chat</button>
+      <button class="nav-btn" data-page="images">🎨 AI Images</button>
+      <button class="nav-btn" data-page="pdf">📄 PDF Assistant</button>
+      <button class="nav-btn" data-page="settings">⚙ Settings</button>
+    </nav>
+
+    <div class="usage">
+      <p>Daily Free Usage</p>
+      <h3 id="usageCount">0 / 30</h3>
+    </div>
+  </aside>
+
+  <main class="chat">
+
+    <section id="chatPage" class="page">
+      <h1>Welcome to 2117 AI</h1>
+      <p>Your smart AI assistant</p>
+
+      <div id="messages" class="messages"></div>
+
+      <div class="composer">
+        <input id="userInput"
+          type="text"
+          placeholder="Ask anything...">
+        <button id="sendBtn">➤</button>
+      </div>
+    </section>
+
+    <section id="voicePage" class="page hidden">
+      <h1>Voice Chat</h1>
+      <p>Talk with 2117 AI</p>
+      <button id="voiceBtn">🎙 Start Voice</button>
+      <p id="voiceStatus">Voice feature needs setup.</p>
+    </section>
+
+    <section id="imagesPage" class="page hidden">
+      <h1>AI Image Generator</h1>
+      <p>Create images with your imagination.</p>
+      <input id="imagePrompt" placeholder="Describe your image...">
+      <button id="generateBtn">Generate Image</button>
+      <div id="imageResult"></div>
+    </section>
+
+    <section id="pdfPage" class="page hidden">
+      <h1>PDF Assistant</h1>
+      <p>Upload a PDF to get started.</p>
+      <input id="pdfFile" type="file" accept=".pdf">
+      <p id="pdfStatus"></p>
+    </section>
+
+    <section id="settingsPage" class="page hidden">
+      <h1>Settings</h1>
+      <p>Welcome to 2117 AI settings.</p>
+      <button id="settingsThemeBtn">Change Theme</button>
+    </section>
+
+    <section id="loginPage" class="page hidden">
+      <h1>Login</h1>
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button>Login</button>
+    </section>
+
+    <section id="signupPage" class="page hidden">
+      <h1>Create Account</h1>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Email">
+      <input type="password" placeholder="Password">
+      <button>Sign Up</button>
+    </section>
+
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
